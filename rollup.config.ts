@@ -15,7 +15,7 @@ const entryPaths = globSync('src/**/main.ts')
 const configs: RollupOptions[] = entryPaths.map(entryPath => ({
   input: entryPath,
   output: {
-    file: entryPath.replace(/^src\//, 'dist/').replace(/\/(.+)\/main\.ts$/, '/$1.min.js'),
+    file: entryPath.replace(/^src\//, 'dist/').replace(/^dist\/(.+)\/main\.ts$/, 'dist/$1.min.js'),
     format: 'iife'
   },
   plugins: [
