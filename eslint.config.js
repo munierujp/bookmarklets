@@ -1,13 +1,17 @@
 // @ts-check
 
+import { munieru } from '@munierujp/eslint-config'
 import { globalIgnores } from 'eslint/config'
-import neostandard from 'neostandard'
-import comments from '@eslint-community/eslint-plugin-eslint-comments/configs'
 
 export default [
   globalIgnores(['dist/']),
-  ...neostandard({
-    ts: true
-  }),
-  comments.recommended
+  ...munieru({ ts: true }),
+  {
+    files: ['src/**/main.ts'],
+    rules: {
+      // Bookmarklets are bundled as IIFEs, so entry points use promise handlers.
+      'unicorn/prefer-await': 'off',
+      'unicorn/prefer-top-level-await': 'off'
+    }
+  }
 ]
