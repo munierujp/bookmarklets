@@ -1,9 +1,7 @@
-// @ts-check
-
 import { munieru } from '@munierujp/eslint-config'
-import { globalIgnores } from 'eslint/config'
+import { defineConfig, globalIgnores } from 'eslint/config'
 
-export default [
+export default defineConfig([
   globalIgnores(['dist/']),
   ...munieru({ ts: true }),
   {
@@ -14,4 +12,4 @@ export default [
       'unicorn/prefer-top-level-await': 'off'
     }
   }
-]
+])
