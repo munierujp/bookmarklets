@@ -1,0 +1,17 @@
+{
+  "extends": [
+    "@tsconfig/bases/strictest",
+    "@tsconfig/bases/node24",
+    "@tsconfig/bases/node-ts"
+  ],
+  "compilerOptions": {
+    "types": [
+      "node"
+    ],
+    "noEmit": true
+  },
+  "include": [
+    "eslint.config.ts",
+    "rollup.config.ts"
+  ]
+}
