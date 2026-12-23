@@ -27,7 +27,7 @@
     "@tsconfig/bases": "1.0.31",
     "@types/node": "26.6.11",
     "eslint": "10.17.0",
-    "glob": "13.0.7",
+    "glob": "14.0.9",
     "jiti": "2.7.0",
     "lockfile-lint": "5.1.1",
     "rimraf": "6.1.5",
