@@ -1,27 +1,11 @@
 {
-  "extends": [    
-    // https://github.com/tsconfig/bases/blob/main/bases/strictest.json
+  "extends": [
     "@tsconfig/bases/strictest",
-    // https://github.com/tsconfig/bases/blob/main/bases/node24.json
-    "@tsconfig/bases/node24"
+    "@tsconfig/bases/node26"
   ],
   "compilerOptions": {
-    "lib": [
-      // https://github.com/tsconfig/bases/blob/main/bases/node24.json
-      "es2024",
-      // https://github.com/tsconfig/bases/blob/main/bases/node24.json
-      "ESNext.Array",
-      // https://github.com/tsconfig/bases/blob/main/bases/node24.json
-      "ESNext.Collection",
-      // https://github.com/tsconfig/bases/blob/main/bases/node24.json
-      "ESNext.Iterator",
-      // https://github.com/tsconfig/bases/blob/main/bases/node24.json
-      "ESNext.Promise",
-      "dom"
-    ],
-    // https://github.com/tsconfig/bases/blob/main/bases/node24.json
     "module": "nodenext",
-    // https://github.com/tsconfig/bases/blob/main/bases/node24.json
-    "target": "es2024"
+    "moduleResolution": "nodenext",
+    "lib": ["es2025", "ESNext.Collection", "ESNext.Temporal", "dom"]
   }
 }
