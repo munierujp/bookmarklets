@@ -30,7 +30,7 @@
     "glob": "13.0.7",
     "jiti": "2.7.0",
     "lockfile-lint": "5.1.1",
-    "rimraf": "6.1.5",
+    "rimraf": "6.1.6",
     "rollup": "4.71.1",
     "rollup-plugin-bookmarklet": "5.0.12",
     "secretlint": "15.1.0",
