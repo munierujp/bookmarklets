@@ -49,7 +49,7 @@
     "rimraf": "6.1.6",
     "rollup": "4.71.1",
     "rollup-plugin-bookmarklet": "5.0.12",
-    "secretlint": "15.3.0",
+    "secretlint": "15.4.0",
     "tslib": "2.9.1",
     "typescript": "6.0.3"
   }
