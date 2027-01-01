@@ -46,7 +46,7 @@
     "glob": "15.0.17",
     "jiti": "2.7.0",
     "lockfile-lint": "5.1.2",
-    "rimraf": "6.1.6",
+    "rimraf": "6.1.7",
     "rollup": "4.71.1",
     "rollup-plugin-bookmarklet": "5.0.12",
     "secretlint": "15.5.0",
